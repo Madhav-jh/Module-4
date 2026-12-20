@@ -1,187 +1,178 @@
+# 1. Class and Objects: Multiplication and Floor Division using if...elif
 
-## Program 1
+## 🎯 Aim
+To write a Python program to perform multiplication and floor division using a class named `CSE` with `if...elif` statements.
 
-### Classes and Objects: Calculate the Area of a Circle
+## 🧠 Algorithm
+1. Create a class `CSE`.
+2. Define the function `setvalues(self,a,b)` to set the values of `a` and `b`.
+3. Define the function `mul(self)` to print the product of `a` and `b`.
+4. Define the function `div(self)` to print the floor division of `a` by `b`.
+5. Read two integers `a` and `b` from the user and create an object `c` of the class `CSE`.
+6. Call `c.setvalues(a,b)`.
+7. Repeat the following using a `while True` loop:
+   - Read the `choice` from the user.
+   - If `choice` is 1, perform multiplication.
+   - Else if `choice` is 2, perform floor division.
+   - Else if `choice` is 0, print `"Exiting!"` and stop the loop.
+   - Else, print the invalid choice message.
+8. End the program.
 
-**Aim**
-
-Calculate the area of a circle with a Python class.
-
-**Procedure / Algorithm**
-
-1. Define a Circle class with a radius.
-2. Implement area() using pi * radius squared.
-3. Create an object.
-4. Print its area.
-
-**Program**
-
-```python
-import math
-class Circle:
-    def __init__(self, radius):
-        self.radius = radius
-    def area(self):
-        return math.pi * self.radius ** 2
-circle = Circle(7)
-print(f"Area: {circle.area():.2f}")
+## 🧾 Program
+```py
+class CSE:
+    def setvalues(self,a,b):
+        self.a=a
+        self.b=b
+    def mul(self):
+        print("Result: ",self.a*self.b)
+    def div(self):
+        print("Result: ",self.a//self.b)
+a=int(input())
+b=int(input())
+c=CSE()
+c.setvalues(a,b)
+while True:
+    choice=int(input())
+    if choice==1:
+        c.mul()
+    elif choice==2:
+        c.div()
+    elif choice==0:
+        print("Exiting!")
+        break;
+    else:
+        print("invalid choice")
 ```
 
-**Sample Output**
+## Output
+(Paste your output screenshot here)
 
-```text
-Area: 153.94
+## Result
+Successfully wrote a Python program to perform multiplication and floor division using a class and `if...elif` statements.
+
+
+# 2. Class and Method: Pet Moving
+
+## 🎯 Aim
+To write a Python program to create a class named `pet` and a method named `move` which prints that the given animal is moving.
+
+## 🧠 Algorithm
+1. Create a class `pet`.
+2. Define the method `move(self,name)` inside the class.
+3. Store the name in `self.name`.
+4. Print the name followed by `"is moving!"`.
+5. Print the name on the next line.
+6. Read the animal name from the user and store it in `n`.
+7. Create an object of the class `pet` and call `move(n)`.
+8. End the program.
+
+## 🧾 Program
+```py
+class pet:
+    def move(self,name):
+        self.name=name
+        print(self.name,"is moving!")
+        print(self.name)
+n=input()
+pet().move(n)
 ```
 
-**Result**
+## Output
+(Paste your output screenshot here)
 
-The program successfully demonstrates calculate the area of a circle with a Python class.
+## Result
+Successfully wrote a Python program to create a class `pet` with a method `move` that prints the given animal is moving.
 
----
 
-## Program 2
+# 3. Dictionary of Factorials
 
-### Dictionary: Merging Two Dictionaries
+## 🎯 Aim
+To write a Python program that asks the user to enter an integer `n` and prints a dictionary whose keys are integers and whose values are their factorials.
 
-**Aim**
+## 🧠 Algorithm
+1. Read an integer `n` from the user.
+2. Create an empty dictionary `d` and set `f=1`.
+3. Repeat for each `i` in `range(1,n)`:
+   - Multiply `f` by `i`.
+   - Store `f` in the dictionary with key `i`.
+4. Print the dictionary `d`.
+5. End the program.
 
-Merge the keys and values of two Python dictionaries.
-
-**Procedure / Algorithm**
-
-1. Initialize two dictionaries.
-2. Merge them with update().
-3. Display the combined dictionary.
-
-**Program**
-
-```python
-first = {'a': 1, 'b': 2}
-second = {'c': 3, 'd': 4}
-merged = first.copy()
-merged.update(second)
-print("Merged:", merged)
+## 🧾 Program
+```py
+n=int(input())
+d={}
+f=1
+for i in range(1,n):
+    f=f*i
+    d[i]=f
+print("The obtained dictionary is d = ",d)
 ```
 
-**Sample Output**
+## Output
+(Paste your output screenshot here)
 
-```text
-Merged: {'a': 1, 'b': 2, 'c': 3, 'd': 4}
-```
+## Result
+Successfully wrote a Python program to create a dictionary of integers and their factorials.
 
-**Result**
 
-The program successfully demonstrates merge the keys and values of two Python dictionaries.
+# 4. Exception Handling: AttributeError using pass
 
----
+## 🎯 Aim
+To write a Python program to handle the error caused by `.get()` (which is not a list method) using the `pass` keyword so that the program does not throw an error.
 
-## Program 3
+## 🧠 Algorithm
+1. Create a list `a` with the values `[1, 3, 5]`.
+2. Use a `try` block and call `a.get(0)`.
+3. Use an `except AttributeError` block and place `pass` inside it.
+4. Print the list `a`.
+5. End the program.
 
-### Dictionary: Sort a Dictionary by Keys and Values
-
-**Aim**
-
-Display dictionary entries sorted by keys and by values.
-
-**Procedure / Algorithm**
-
-1. Create a dictionary.
-2. Use sorted() for key ordering.
-3. Use key=lambda pair: pair[1] for value ordering.
-4. Print both.
-
-**Program**
-
-```python
-data = {'banana': 3, 'apple': 1, 'cherry': 2}
-by_key = dict(sorted(data.items()))
-by_value = dict(sorted(data.items(), key=lambda item: item[1]))
-print("By keys:", by_key)
-print("By values:", by_value)
-```
-
-**Sample Output**
-
-```text
-By keys: {'apple': 1, 'banana': 3, 'cherry': 2}
-By values: {'apple': 1, 'cherry': 2, 'banana': 3}
-```
-
-**Result**
-
-The program successfully demonstrates display dictionary entries sorted by keys and by values.
-
----
-
-## Program 4
-
-### Exception Handling: Avoiding Index Errors
-
-**Aim**
-
-Handle an invalid list index without crashing.
-
-**Procedure / Algorithm**
-
-1. Define a list.
-2. Attempt to access an out-of-range index.
-3. Catch IndexError.
-4. Print a helpful message.
-
-**Program**
-
-```python
-items = [10, 20, 30]
+## 🧾 Program
+```py
+a = [1, 3, 5]
 try:
-    print(items[5])
-except IndexError:
-    print("Index out of range")
+    a.get(0)
+except AttributeError:
+    pass
+print(a)
 ```
 
-**Sample Output**
+## Output
+(Paste your output screenshot here)
 
-```text
-Index out of range
+## Result
+Successfully wrote a Python program that handles the `AttributeError` using the `pass` keyword.
+
+
+# 5. Traffic Determination using if...elif...else
+
+## 🎯 Aim
+To write a Python program to determine the traffic based on the fraction of roadways covered.
+
+## 🧠 Algorithm
+1. Read the traffic fraction from the user and store it in `a`.
+2. Check if `a > 0.5`.
+   - If true, print `"High Traffic!"`.
+3. Else check if `a > 0.25`.
+   - If true, print `"Medium Traffic"`.
+4. Else, print `"Low Traffic"`.
+5. End the program.
+
+## 🧾 Program
+```py
+a=float(input())
+if a>0.5:
+    print("High Traffic!")
+elif a>0.25 :
+    print("Medium Traffic")
+else:
+    print("Low Traffic")
 ```
 
-**Result**
+## Output
+(Paste your output screenshot here)
 
-The program successfully demonstrates handle an invalid list index without crashing.
-
----
-
-## Program 5
-
-### File Handling: Count Lines Not Starting with 'T'
-
-**Aim**
-
-Count the lines in a text file that do not begin with uppercase T.
-
-**Procedure / Algorithm**
-
-1. Create an example text file.
-2. Read its lines.
-3. Count those not starting with T.
-4. Display the count.
-
-**Program**
-
-```python
-from pathlib import Path
-path = Path("sample.txt")
-path.write_text("Tiger\nApple\nTree\nBanana\n", encoding="utf-8")
-with path.open(encoding="utf-8") as file:
-    count = sum(1 for line in file if not line.startswith('T'))
-print("Lines not starting with T:", count)
-```
-
-**Sample Output**
-
-```text
-Lines not starting with T: 2
-```
-
-**Result**
-
-The program successfully demonstrates count the lines in a text file that do not begin with uppercase T.
+## Result
+Successfully wrote a Python program to determine the traffic based on the fraction of roadways covered.
