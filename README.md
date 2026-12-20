@@ -46,7 +46,10 @@ while True:
 ```
 
 ## Output
-(Paste your output screenshot here)
+<img width="532" height="230" alt="Screenshot 2026-12-20 213441" src="https://github.com/user-attachments/assets/1f4f874d-3a39-4ae8-8388-e20aa8372789" />
+
+
+
 
 ## Result
 Successfully wrote a Python program to perform multiplication and floor division using a class and `if...elif` statements.
@@ -79,7 +82,11 @@ pet().move(n)
 ```
 
 ## Output
-(Paste your output screenshot here)
+<img width="447" height="188" alt="Screenshot 2026-12-20 213450" src="https://github.com/user-attachments/assets/457bda74-aad6-4c1a-84e0-b40caf8f294a" />
+
+
+
+
 
 ## Result
 Successfully wrote a Python program to create a class `pet` with a method `move` that prints the given animal is moving.
@@ -111,7 +118,10 @@ print("The obtained dictionary is d = ",d)
 ```
 
 ## Output
-(Paste your output screenshot here)
+<img width="788" height="151" alt="Screenshot 2026-12-20 213457" src="https://github.com/user-attachments/assets/713fc486-d2b3-4b15-bd50-a7d39ca02b53" />
+
+
+
 
 ## Result
 Successfully wrote a Python program to create a dictionary of integers and their factorials.
@@ -140,7 +150,10 @@ print(a)
 ```
 
 ## Output
-(Paste your output screenshot here)
+<img width="597" height="143" alt="Screenshot 2026-12-20 213504" src="https://github.com/user-attachments/assets/861870f3-a472-4d2b-b9c8-4957f9330de9" />
+
+
+
 
 ## Result
 Successfully wrote a Python program that handles the `AttributeError` using the `pass` keyword.
@@ -172,7 +185,9 @@ else:
 ```
 
 ## Output
-(Paste your output screenshot here)
+<img width="436" height="182" alt="Screenshot 2026-12-20 213517" src="https://github.com/user-attachments/assets/b12fb96c-001e-4ad3-8f15-bbc435b4902e" />
+
+
 
 ## Result
 Successfully wrote a Python program to determine the traffic based on the fraction of roadways covered.
